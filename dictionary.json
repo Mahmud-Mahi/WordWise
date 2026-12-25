@@ -450106,14 +450106,15 @@
         "antonyms": []
     },
     "hello": {
-        "definition": "",
+        "definition": "\"Hello!\" or an equivalent greeting.",
         "examples": [
-            "Hello world!"
+            "Hello world"
         ],
         "synonyms": [
             "welcome",
             "greeting",
-            "hi"
+            "hi",
+            "howdy"
         ],
         "antonyms": [
             "farewell",
@@ -817569,7 +817570,9 @@
     "apothecary": {
         "definition": "a person who prepared and sold medicines & drugs",
         "examples": [
-            "The growing presence of everyday mediacal practioners like apothecaries made magic obsolete"
+            "The growing presence of everyday medical practioners",
+            "like apothecaries & druggists",
+            "made magic obselete"
         ],
         "synonyms": [
             ""
@@ -817695,6 +817698,424 @@
     "ai": {
         "definition": "A type of three-toed sloth, Bradypus tridactylus, endemic to forests of southern Venezuela, the Guianas, and northern Brazil.",
         "examples": [],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "islam": {
+        "definition": "the religion of the Muslims, a monotheistic faith regarded as revealed through Muhammad as the Prophet of Allah.",
+        "examples": [
+            "They argue Islam is a religion of peace & that Islamic faith is not the cause of terrorism."
+        ],
+        "synonyms": [
+            "Mohammedanism"
+        ],
+        "antonyms": []
+    },
+    "satanism": {
+        "definition": "Worship of Satan (usually synonymous with \"the Devil\").",
+        "examples": [
+            "Religious groups that follow Satanism include Luciferians and Laveyans."
+        ],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "hindu": {
+        "definition": "a follower of Hinduism, relating to Hindus or Hinduism.",
+        "examples": [
+            "Lord shiva the destroyer",
+            "is one of the three primary hindu deities or Trimurti"
+        ],
+        "synonyms": [
+            "Hindustani"
+        ],
+        "antonyms": []
+    },
+    "christianity": {
+        "definition": "the religion based on the person & teachings of Jesus of Nazareth, or its belief and practices.",
+        "examples": [
+            "it is argued that he was the first to make Christianity a new religion",
+            "rather than a sect of Judaism"
+        ],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "buddhist": {
+        "definition": "an adherent of the religion based on the teachings of Buddha.",
+        "examples": [
+            "She was a practicing Buddhist"
+        ],
+        "synonyms": [
+            "Atheistic",
+            "Nihilistic",
+            "Monist"
+        ],
+        "antonyms": []
+    },
+    "jew": {
+        "definition": "The jewfish.",
+        "examples": [],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "jews": {
+        "definition": "The jewfish.",
+        "examples": [],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "jewish": {
+        "definition": "relating to , associated with, or denoting Jews or Judaism",
+        "examples": [
+            "the Jewish people"
+        ],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "sync": {
+        "definition": "Harmony.",
+        "examples": [
+            "Our cloud storage automatically syncs your files to all your devices.",
+            "The generator went off line when it lost synchronization with the power line."
+        ],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "sunday": {
+        "definition": "The day before Monday & following Saturday",
+        "examples": [],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "friday": {
+        "definition": "The day before Saturday & following Thursday",
+        "examples": [],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "monday": {
+        "definition": "The day before Tuesday & following Sunday",
+        "examples": [
+            "On monday",
+            "she goes to office."
+        ],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "saturday": {
+        "definition": "The day before Sunday & following Friday",
+        "examples": [],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "tuesday": {
+        "definition": "The day before Wednesday & following Monday",
+        "examples": [
+            "Tuesday is a off-day for me."
+        ],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "thursday": {
+        "definition": "The day before Friday & following Wednesday",
+        "examples": [],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "distinguishing": {
+        "definition": "To recognize someone or something as different from others based on its characteristics.",
+        "examples": [
+            "The soldier distinguished himself in combat and received a medal."
+        ],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "inhibiting": {
+        "definition": "To hold in or hold back; to keep in check; restrain.",
+        "examples": [],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "tedious": {
+        "definition": "Boring, monotonous, time-consuming, wearisome.",
+        "examples": [],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "constrain": {
+        "definition": "To force physically, by strong persuasion or pressuring; to compel; to oblige.",
+        "examples": [],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "goodbye": {
+        "definition": "An utterance of goodbye, the wishing of farewell to someone.",
+        "examples": [
+            "They made their good-byes."
+        ],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "goodnight": {
+        "definition": "Alternative spelling of good night",
+        "examples": [],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "devouring": {
+        "definition": "To eat quickly, greedily, hungrily, or ravenously.",
+        "examples": [
+            "The fire was devouring the building.",
+            "She intended to devour the book.",
+            "After the death of his wife, he was devoured by grief."
+        ],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "howdy": {
+        "definition": "A wife, a midwife.",
+        "examples": [
+            "Howdy folks, and welcome to our ninth annual chili cookoff!"
+        ],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "fill out": {
+        "definition": "To complete a form or questionnaire with requested information.",
+        "examples": [
+            "Please fill out this application if you are interested in the job.",
+            "He began to fill out once he started college."
+        ],
+        "synonyms": [
+            "populate",
+            "complete",
+            "fill in"
+        ],
+        "antonyms": []
+    },
+    "fill up": {
+        "definition": "To make (something) completely full.",
+        "examples": [
+            "It costs a fortune these days to fill up.",
+            "Thanks for the chocolate cake \u2013 it really filled me up!"
+        ],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "lunatics": {
+        "definition": "An insane person.",
+        "examples": [],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "madhouse": {
+        "definition": "A house where insane persons are confined; an insane asylum.",
+        "examples": [],
+        "synonyms": [
+            "insane asylum",
+            "mental hospital"
+        ],
+        "antonyms": []
+    },
+    "inmates": {
+        "definition": "A person confined to an institution such as a prison (as a convict) or hospital (as a patient).",
+        "examples": [],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "aliment": {
+        "definition": "Food.",
+        "examples": [],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "fright": {
+        "definition": "A state of terror excited by the sudden appearance of danger; sudden and violent fear, usually of short duration; a sudden alarm.",
+        "examples": [],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "modalities": {
+        "definition": "The fact of being modal.",
+        "examples": [],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "verbose": {
+        "definition": "Abounding in words, containing more words than necessary; long-winded.",
+        "examples": [],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "pedestrians": {
+        "definition": "A walker; one who walks or goes on foot, especially as opposed to one who uses a vehicle.",
+        "examples": [],
+        "synonyms": [
+            "footgoer",
+            "footfarer",
+            "footer"
+        ],
+        "antonyms": []
+    },
+    "regime": {
+        "definition": "Mode of rule or management.",
+        "examples": [
+            "a prison regime",
+            "a capitalist regime",
+            "Heaven will eliminate the tyrannical regimes.",
+            "A typical annual water level regime would include a gradual summer drawdown beginning in early May."
+        ],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "silvery": {
+        "definition": "Resembling silver in color, shiny white.",
+        "examples": [
+            "a silvery laugh"
+        ],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "peril": {
+        "definition": "A situation of serious and immediate danger.",
+        "examples": [
+            "The perils of the jungle (animals and insects, weather, etc)"
+        ],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "forego": {
+        "definition": "To precede, to go before.",
+        "examples": [],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "ng": {
+        "definition": "A repository on a computer network where people can post messages, usually about a single subject.",
+        "examples": [],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "hither": {
+        "definition": "On this side; the nearer.",
+        "examples": [
+            "1954, The essential Not-self could be perceived very clearly in things and in living creatures on the hither side of good and evil. \u2014 Aldous Huxley, The Doors of Perception (Chatto & Windus 1954, p. 30)",
+            "He went hither and thither."
+        ],
+        "synonyms": [
+            "citerior"
+        ],
+        "antonyms": []
+    },
+    "discharging": {
+        "definition": "To accomplish or complete, as an obligation.",
+        "examples": [
+            "to discharge a prisoner",
+            "to discharge a cargo",
+            "A pipe discharges water.",
+            "He discharged a horrible oath.",
+            "to discharge the colour from a dyed fabric in order to form light figures on a dark background"
+        ],
+        "synonyms": [
+            "let go",
+            "fire",
+            "terminate"
+        ],
+        "antonyms": []
+    },
+    "overwritten": {
+        "definition": "To destroy (older data) by recording new data over it.",
+        "examples": [
+            "I accidentally saved my unwanted changes and overwrote the version of the document I wanted to keep."
+        ],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "comparing": {
+        "definition": "To assess the similarities and differences between two or more things [\"to compare X with Y\"]. Having made the comparison of X with Y, one might have found it similar to Y or different from Y.",
+        "examples": [
+            "Compare the tiger's coloration with that of the zebra.",
+            "Astronomers have compared comets to dirty snowballs.",
+            "We compare \"good\" as \"good\", \"better\", \"best\".",
+            "A sapling and a fully-grown oak tree do not compare."
+        ],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "ascii": {
+        "definition": "Person or thing without a shadow",
+        "examples": [],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "redox": {
+        "definition": "A reaction in which an oxidation and a reduction occur simultaneously; a reaction in which electrons are transferred.",
+        "examples": [],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "moister": {
+        "definition": "Slightly wet; characterised by the presence of moisture, not dry; damp.",
+        "examples": [],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "assessed": {
+        "definition": "To determine, estimate or judge the value of; to evaluate",
+        "examples": [
+            "He assessed the situation.",
+            "A $10.00 late fee will be assessed on all overdue accounts.",
+            "Once you've submitted a tax return, the Tax Department will assess the amount of tax you still owe."
+        ],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "ghostwrite": {
+        "definition": "(authorship) To write under the name of another (especially literary works).",
+        "examples": [
+            "Mariana would rather not ghostwrite for a living because she finds it a thankless task.",
+            "The president has someone to ghostwrite his addresses."
+        ],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "expunged": {
+        "definition": "To erase or strike out.",
+        "examples": [],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "deprecated": {
+        "definition": "To belittle or express disapproval of.",
+        "examples": [
+            "He deprecates any praise of his own merits.",
+            "It is still supported but strongly deprecated.",
+            "Foo() has been deprecated; it outputs a debug message and then calls Foo2()"
+        ],
+        "synonyms": [
+            "on its way out",
+            "obsolescent"
+        ],
+        "antonyms": []
+    },
+    "foci": {
+        "definition": "A point at which reflected or refracted rays of light converge.",
+        "examples": [
+            "The heat of sunlight at the focus of a magnifying glass can easily set dry leaves on fire.",
+            "Unfortunately, the license plate is out of focus in this image.",
+            "During this scene, the boy\u2019s face shifts subtly from soft focus into sharp focus.",
+            "I believe I can bring the high degree of focus required for this important job.",
+            "The earthquake's focus was at exactly 37 degrees north, 18 degrees south, seventy five meters below the ground.",
+            "Text entered at the keyboard or pasted from a clipboard is sent to the component which currently has the focus."
+        ],
+        "synonyms": [],
+        "antonyms": []
+    },
+    "canonical": {
+        "definition": "The formal robes of a priest.",
+        "examples": [
+            "The men played golf in the most canonical way, with no local rules.",
+            "the reduction of a linear substitution to its canonical form"
+        ],
         "synonyms": [],
         "antonyms": []
     }
