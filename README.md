@@ -3,8 +3,9 @@ A powerful, user-friendly dictionary with an interactive graphical interface. It
 
 ### Screenshots
 
-<img width="500" alt="WordWise v0.1.0 search result" src="screenshots/search.png" />
-<img width="520" alt="WordWise AI Settings" src="screenshots/settings.png" />
+<img width="415" alt="WordWise v0.1.0 search result" src="screenshots/search.png" />
+
+<img width="540" alt="WordWise AI Settings" src="screenshots/settings.png" />
 
 *Searching a word in WordWise v0.1.0 &nbsp;·&nbsp; AI Settings window*
 
